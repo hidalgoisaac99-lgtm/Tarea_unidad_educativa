@@ -12,13 +12,13 @@ $seccion = $_GET["seccion"];
 </head>
 <body>
     <header>
-        <h1>Sitio Web de la Institución Educativa</h1>
+        <h1>Unidad Educativa Antonio Neumane</h1>
     </header>
 
     <nav>
         <a href="index.php">Inicio</a>
         <a href="unidades.php">Unidades</a>
-        <a href="contacto.php">Contacto</a>
+        <a href="contactos.php">Contacto</a>
     </nav>
 
     <div class="contenido">

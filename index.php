@@ -6,7 +6,6 @@
     <title>Inicio - Sitio Web Educativo </title>
     <link rel="stylesheet" href="css/estilos.css">
    
-
 </head>
 <body>
     <h1>Unidad Educativa Antonio Neumane</h1>
@@ -26,7 +25,7 @@
 
         <ul>
             <li><a href="recibir_get.php?seccion=Unidades">Unidades</a> - Información sobre nuestras unidades académicas</li>
-            <li><a href="contacto.php">Contacto</a> - Formulario para enviar tus datos</li>
+            <li><a href="contactos.php">Contacto</a> Formulario para enviar tus datos</li>
         </ul>
 
     </div>
